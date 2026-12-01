@@ -1,0 +1,41 @@
+[
+  {
+    "repository": "fps-tune",
+    "revision": "c7cea10a02cd4aa6bb1c45b09f2f38faaa874f77",
+    "directories": {
+      ".github": 5,
+      "FpsTune.Wpf": 409,
+      "FpsTune.Wpf.Tests": 156,
+      "assets": 19,
+      "catalog": 3,
+      "installer": 1,
+      "licenses": 17,
+      "tools": 16
+    }
+  },
+  {
+    "repository": "dsh-toolgate",
+    "revision": "e20cafe44c08b9f436363c58047aea2bf9aa5d95",
+    "directories": {
+      ".github": 3,
+      "assets": 1,
+      "docs": 3,
+      "host-tests": 2,
+      "lib": 14,
+      "locale": 2,
+      "scripts": 7,
+      "test": 16
+    }
+  },
+  {
+    "repository": "storage-analyzer",
+    "revision": "c98f1ac2dbb77b72b3fa969d0692e00f88095335",
+    "directories": {
+      ".github": 1,
+      "assets": 1,
+      "docs": 1,
+      "references": 2,
+      "scripts": 15
+    }
+  }
+]
