@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="磁盘体检">
+  <defs>
+    <linearGradient id="base" x2=".56" y2="1">
+      <stop stop-color="#6268de"/>
+      <stop offset="1" stop-color="#383396"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#base)"/>
+  <path d="M32 15a17 17 0 1 0 17 17" fill="none" stroke="#f3f3ff" stroke-width="7"/>
+  <path d="M36 11.8A20.5 20.5 0 0 1 52.2 28H36Z" fill="#9cdffb"/>
+  <path d="M32 24a8 8 0 1 0 8 8h-8Z" fill="#b6b4ff"/>
+</svg>
